@@ -13,9 +13,9 @@ public class NotificationWhatsappProvider implements INotificationProvider {
         
         return 
         "===== WhatsApp =====\n"
-        + "Destinatario: " + user.getPhoneNumber() + "\n" 
-        + "Mensagem: " + message.getContent() + "\n"
-        + "WhatsApp enviado com sucesso!" + "\n"
+        + "Addressee: " + user.getPhoneNumber() + "\n" 
+        + "Message: " + message.getContent() + "\n"
+        + "WhatsApp message sent successfully!" + "\n"
         + "================\n";
     }
 }
