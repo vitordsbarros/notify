@@ -13,10 +13,10 @@ public class NotificationEmailProvider implements INotificationProvider {
         
         return 
         "===== Email =====\n"
-        + "Usuario: " + user.getName() + "\n"
-        + "Destinatario: " + user.getEmail() + "\n" 
-        + "Mensagem: " + message.getContent() + "\n"
-        + "Email enviado com sucesso!" + "\n"
+        + "User: " + user.getName() + "\n"
+        + "Addressee: " + user.getEmail() + "\n" 
+        + "Message: " + message.getContent() + "\n"
+        + "Email sent successfully!" + "\n"
         + "================\n";
     }
 }
