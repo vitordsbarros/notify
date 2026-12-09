@@ -13,10 +13,10 @@ public class NotificationSmsProvider implements INotificationProvider {
         
         return 
         "===== SMS =====\n"
-        + "Usuario: " + user.getName() + "\n"
-        + "Destinatario: " + user.getPhoneNumber() + "\n" 
-        + "Mensagem: " + message.getContent() + "\n"
-        + "SMS enviado com sucesso!" + "\n"
+        + "User: " + user.getName() + "\n"
+        + "Addressee: " + user.getPhoneNumber() + "\n" 
+        + "Message: " + message.getContent() + "\n"
+        + "SMS sent successfully!" + "\n"
         + "================\n";
     }
 }
