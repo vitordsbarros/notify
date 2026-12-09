@@ -9,7 +9,7 @@ import services.NotificationWhatsappProvider;
 public class App {
     void main(){
         User user = new User("Username", "meuEmail@gmail.com", "+00 00 0-0000-0000");
-        Message message = new Message("Mensagem enviada com sucesso!");
+        Message message = new Message("Message sent successfully; please rate this study!");
         Notification notification = new Notification(user, message);
 
         INotificationProvider emailProvider = new NotificationEmailProvider();
